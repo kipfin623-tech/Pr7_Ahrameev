@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Kalkulyator IMT</string>
+
+    <string name="title_main">Kalkulyator IMT</string>
+    <string name="subtitle_main">Vvedite rost i ves dlya rascheta indeksa massy tela</string>
+    <string name="hint_height">Rost (50-250 sm)</string>
+    <string name="hint_weight">Ves (20-300 kg)</string>
+    <string name="btn_calculate">Rasschitat</string>
+    <string name="btn_open_history">Istoriya izmereniy</string>
+
+    <string name="err_height_range">Vvedite rost ot 50 do 250 sm</string>
+    <string name="err_weight_range">Vvedite ves ot 20 do 300 kg</string>
+
+    <string name="bmi_underweight">Nedostatok massy tela</string>
+    <string name="bmi_normal">Normalnaya massa tela</string>
+    <string name="bmi_overweight">Izbytochnaya massa tela</string>
+    <string name="bmi_obesity">Ozhirenie</string>
+
+    <string name="title_result">Rezultat rascheta</string>
+    <string name="result_bmi_format">%.1f</string>
+    <string name="result_params_format">Rost: %1$.1f sm  |  Ves: %2$.1f kg</string>
+    <string name="btn_share">Podelitsya rezultatom</string>
+    <string name="btn_back">Nazad</string>
+    <string name="share_chooser_title">Podelitsya rezultatom IMT</string>
+    <string name="share_text_format">Moy indeks massy tela (IMT): %1$.1f (%2$s). Rost: %3$.1f sm, ves: %4$.1f kg.</string>
+    <string name="err_no_share_app">Ne naydeno prilozhenie dlya otpravki teksta</string>
+
+    <string name="title_history">Dnevnik vesa i IMT</string>
+    <string name="history_empty">Istoriya poka pusta. Vypolnite pervyy raschet na glavnom ekrane.</string>
+    <string name="btn_clear_history">Ochistit istoriyu</string>
+    <string name="history_item_format">%1$s\nIMT: %2$.1f - %3$s\nRost: %4$.1f sm, Ves: %5$.1f kg</string>
+</resources>
